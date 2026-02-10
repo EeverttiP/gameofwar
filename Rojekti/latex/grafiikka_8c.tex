@@ -1,0 +1,154 @@
+\doxysection{grafiikka.\+c File Reference}
+\hypertarget{grafiikka_8c}{}\label{grafiikka_8c}\index{grafiikka.c@{grafiikka.c}}
+
+
+Game of War -\/pelin graafiset toiminnot ncurses-\/kirjastolla.  
+
+
+{\ttfamily \#include $<$ncurses.\+h$>$}\newline
+{\ttfamily \#include "{}game.\+h"{}}\newline
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{grafiikka_8c_ad3cd972b2131a2e8ba0b1d67791bba1a}{gfx\+\_\+menu\+\_\+init}} (int items)
+\begin{DoxyCompactList}\small\item\em Alustaa valikkoikkunan. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{grafiikka_8c_a61608e45fb57d74db543574e5c265f63}{gfx\+\_\+menu\+\_\+draw}} (int selected, \mbox{\hyperlink{struct_menu_item}{Menu\+Item}} \texorpdfstring{$\ast$}{*}menu, int menu\+\_\+items, int \texorpdfstring{$\ast$}{*}idx)
+\begin{DoxyCompactList}\small\item\em Piirtää valikon ruudulle. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{grafiikka_8c_ab0b4c22cd798389c6536eff454529549}{gfx\+\_\+menu\+\_\+end}} ()
+\begin{DoxyCompactList}\small\item\em Vapauttaa valikkoikkunan. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{grafiikka_8c_a90921b5fa15cc220c0e8dfae934e899c}{gfx\+\_\+init}} ()
+\begin{DoxyCompactList}\small\item\em Alustaa pelin grafiikkaikkunat. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{grafiikka_8c_aa529610ebeaacc3607ff071d676287ef}{gfx\+\_\+draw\+\_\+board}} ()
+\begin{DoxyCompactList}\small\item\em Piirtää pelilaudan ruudukon ja solujen värit. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{grafiikka_8c_a05144690732bd657bb4ef5c61b22ac88}{gfx\+\_\+end}} ()
+\begin{DoxyCompactList}\small\item\em Vapauttaa kaikki grafiikan käyttämät ikkunat. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+WINDOW \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{grafiikka_8c_a88294f4c5e1259519d50e47945c2a32f}{board\+\_\+win}}
+\item 
+WINDOW \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{grafiikka_8c_af89aaaf4326fffccede1cb603a5fefb6}{info\+\_\+win}}
+\item 
+WINDOW \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{grafiikka_8c_afe5685d2e14ea87d5e6c17cf56fa36f4}{menu\+\_\+win}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Game of War -\/pelin graafiset toiminnot ncurses-\/kirjastolla. 
+
+\begin{DoxyAuthor}{Author}
+Eevertti Pylkkä 
+\end{DoxyAuthor}
+\begin{DoxyDate}{Date}
+2025-\/12-\/03 
+\end{DoxyDate}
+\begin{DoxyVersion}{Version}
+1.\+5
+\end{DoxyVersion}
+
+
+Tämä moduuli sisältää kaikki grafiikkaan liittyvät aliohjelmat\+: valikon piirron, pelilaudan ruudukon piirtämisen ja ikkunoiden alustuksen ja tuhoamisen. 
+
+\label{doc-func-members}
+\Hypertarget{grafiikka_8c_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{grafiikka_8c_aa529610ebeaacc3607ff071d676287ef}\index{grafiikka.c@{grafiikka.c}!gfx\_draw\_board@{gfx\_draw\_board}}
+\index{gfx\_draw\_board@{gfx\_draw\_board}!grafiikka.c@{grafiikka.c}}
+\doxysubsubsection{\texorpdfstring{gfx\_draw\_board()}{gfx\_draw\_board()}}
+{\footnotesize\ttfamily \label{grafiikka_8c_aa529610ebeaacc3607ff071d676287ef} 
+void gfx\+\_\+draw\+\_\+board (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Piirtää pelilaudan ruudukon ja solujen värit. 
+
+\Hypertarget{grafiikka_8c_a05144690732bd657bb4ef5c61b22ac88}\index{grafiikka.c@{grafiikka.c}!gfx\_end@{gfx\_end}}
+\index{gfx\_end@{gfx\_end}!grafiikka.c@{grafiikka.c}}
+\doxysubsubsection{\texorpdfstring{gfx\_end()}{gfx\_end()}}
+{\footnotesize\ttfamily \label{grafiikka_8c_a05144690732bd657bb4ef5c61b22ac88} 
+void gfx\+\_\+end (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Vapauttaa kaikki grafiikan käyttämät ikkunat. 
+
+\Hypertarget{grafiikka_8c_a90921b5fa15cc220c0e8dfae934e899c}\index{grafiikka.c@{grafiikka.c}!gfx\_init@{gfx\_init}}
+\index{gfx\_init@{gfx\_init}!grafiikka.c@{grafiikka.c}}
+\doxysubsubsection{\texorpdfstring{gfx\_init()}{gfx\_init()}}
+{\footnotesize\ttfamily \label{grafiikka_8c_a90921b5fa15cc220c0e8dfae934e899c} 
+void gfx\+\_\+init (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Alustaa pelin grafiikkaikkunat. 
+
+\Hypertarget{grafiikka_8c_a61608e45fb57d74db543574e5c265f63}\index{grafiikka.c@{grafiikka.c}!gfx\_menu\_draw@{gfx\_menu\_draw}}
+\index{gfx\_menu\_draw@{gfx\_menu\_draw}!grafiikka.c@{grafiikka.c}}
+\doxysubsubsection{\texorpdfstring{gfx\_menu\_draw()}{gfx\_menu\_draw()}}
+{\footnotesize\ttfamily \label{grafiikka_8c_a61608e45fb57d74db543574e5c265f63} 
+void gfx\+\_\+menu\+\_\+draw (\begin{DoxyParamCaption}\item[{int}]{selected}{, }\item[{\mbox{\hyperlink{struct_menu_item}{Menu\+Item}} \texorpdfstring{$\ast$}{*}}]{menu}{, }\item[{int}]{menu\+\_\+items}{, }\item[{int \texorpdfstring{$\ast$}{*}}]{idx}{}\end{DoxyParamCaption})}
+
+
+
+Piirtää valikon ruudulle. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em selected} & Korostettuna oleva valikkokohta. \\
+\hline
+{\em menu} & Valikkoelementtien taulukko. \\
+\hline
+{\em menu\+\_\+items} & Valikkokohtien määrä. \\
+\hline
+{\em idx} & Jokaisen valikkokohdan nykyinen valintaindeksi. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{grafiikka_8c_ab0b4c22cd798389c6536eff454529549}\index{grafiikka.c@{grafiikka.c}!gfx\_menu\_end@{gfx\_menu\_end}}
+\index{gfx\_menu\_end@{gfx\_menu\_end}!grafiikka.c@{grafiikka.c}}
+\doxysubsubsection{\texorpdfstring{gfx\_menu\_end()}{gfx\_menu\_end()}}
+{\footnotesize\ttfamily \label{grafiikka_8c_ab0b4c22cd798389c6536eff454529549} 
+void gfx\+\_\+menu\+\_\+end (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Vapauttaa valikkoikkunan. 
+
+\Hypertarget{grafiikka_8c_ad3cd972b2131a2e8ba0b1d67791bba1a}\index{grafiikka.c@{grafiikka.c}!gfx\_menu\_init@{gfx\_menu\_init}}
+\index{gfx\_menu\_init@{gfx\_menu\_init}!grafiikka.c@{grafiikka.c}}
+\doxysubsubsection{\texorpdfstring{gfx\_menu\_init()}{gfx\_menu\_init()}}
+{\footnotesize\ttfamily \label{grafiikka_8c_ad3cd972b2131a2e8ba0b1d67791bba1a} 
+void gfx\+\_\+menu\+\_\+init (\begin{DoxyParamCaption}\item[{int}]{items}{}\end{DoxyParamCaption})}
+
+
+
+Alustaa valikkoikkunan. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em items} & Valikkokohtien määrä. \\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-var-members}
+\Hypertarget{grafiikka_8c_doc-var-members}
+\doxysubsection{Variable Documentation}
+\Hypertarget{grafiikka_8c_a88294f4c5e1259519d50e47945c2a32f}\index{grafiikka.c@{grafiikka.c}!board\_win@{board\_win}}
+\index{board\_win@{board\_win}!grafiikka.c@{grafiikka.c}}
+\doxysubsubsection{\texorpdfstring{board\_win}{board\_win}}
+{\footnotesize\ttfamily \label{grafiikka_8c_a88294f4c5e1259519d50e47945c2a32f} 
+WINDOW\texorpdfstring{$\ast$}{*} board\+\_\+win}
+
+Pelilaudan grafiikkaikkuna \Hypertarget{grafiikka_8c_af89aaaf4326fffccede1cb603a5fefb6}\index{grafiikka.c@{grafiikka.c}!info\_win@{info\_win}}
+\index{info\_win@{info\_win}!grafiikka.c@{grafiikka.c}}
+\doxysubsubsection{\texorpdfstring{info\_win}{info\_win}}
+{\footnotesize\ttfamily \label{grafiikka_8c_af89aaaf4326fffccede1cb603a5fefb6} 
+WINDOW\texorpdfstring{$\ast$}{*} info\+\_\+win}
+
+Tietopaneeli \Hypertarget{grafiikka_8c_afe5685d2e14ea87d5e6c17cf56fa36f4}\index{grafiikka.c@{grafiikka.c}!menu\_win@{menu\_win}}
+\index{menu\_win@{menu\_win}!grafiikka.c@{grafiikka.c}}
+\doxysubsubsection{\texorpdfstring{menu\_win}{menu\_win}}
+{\footnotesize\ttfamily \label{grafiikka_8c_afe5685d2e14ea87d5e6c17cf56fa36f4} 
+WINDOW\texorpdfstring{$\ast$}{*} menu\+\_\+win}
+
+Valikon ikkuna 

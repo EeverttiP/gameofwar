@@ -1,0 +1,131 @@
+\doxysection{logiikka.\+c File Reference}
+\hypertarget{logiikka_8c}{}\label{logiikka_8c}\index{logiikka.c@{logiikka.c}}
+
+
+Game of War -\/pelin logiikkafunktiot.  
+
+
+{\ttfamily \#include $<$stdio.\+h$>$}\newline
+{\ttfamily \#include $<$stdlib.\+h$>$}\newline
+{\ttfamily \#include $<$ncurses.\+h$>$}\newline
+{\ttfamily \#include "{}game.\+h"{}}\newline
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{logiikka_8c_a282bf24b3b9377f4a919ff69ec96b9b6}{countneighbors}} (int row, int col, int counts\mbox{[}\mbox{\hyperlink{game_8h_aa3cbddd4048a98831767857b4084e136}{SPECIES}}+1\mbox{]})
+\begin{DoxyCompactList}\small\item\em Laskee solun ympärillä olevien lajien määrät. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{logiikka_8c_ad2ac527cc2937e5790c1c40d9170bda6}{changeboard}} ()
+\begin{DoxyCompactList}\small\item\em Laskee jokaiselle solulle sen tulevan tilan. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{logiikka_8c_af1e39aae281fc054300ee3009c947da1}{mergeboard}} ()
+\begin{DoxyCompactList}\small\item\em Päivittää tulevan sukupolven nykyiseksi. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{logiikka_8c_a23cde76d8b1cddbc93139e4755beeb39}{randomspawn}} (int counts\mbox{[}\mbox{\hyperlink{game_8h_aa3cbddd4048a98831767857b4084e136}{SPECIES}}\mbox{]})
+\begin{DoxyCompactList}\small\item\em Luo satunnaisia populaatiokeskittymiä jokaiselle lajille. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{logiikka_8c_a7d4a43633e7c6085559d28059c6538e1}{showpopulation}} (int generation)
+\begin{DoxyCompactList}\small\item\em Näyttää populaatiotiedot info-\/paneelissa. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{structcell}{cell}} \mbox{\hyperlink{logiikka_8c_abdd93d0a85cc2290045b635b096326da}{board}} \mbox{[}\mbox{\hyperlink{game_8h_ac6f18a9e1d00b4637522b1b469a92021}{ROW}}\mbox{]}\mbox{[}\mbox{\hyperlink{game_8h_a1f55eb6587481328c753a5c438275a3e}{COLUMN}}\mbox{]} = \{0\}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Game of War -\/pelin logiikkafunktiot. 
+
+\begin{DoxyAuthor}{Author}
+Eevertti Pylkkä 
+\end{DoxyAuthor}
+\begin{DoxyDate}{Date}
+2025-\/12-\/03 
+\end{DoxyDate}
+\begin{DoxyVersion}{Version}
+1.\+5
+\end{DoxyVersion}
+
+
+Tämä moduuli sisältää naapurilaskennan, seuraavan sukupolven muodostamisen, tallennuksen pelilaudalle sekä alkupopulaatioiden satunnaisen generoinnin. 
+
+\label{doc-func-members}
+\Hypertarget{logiikka_8c_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{logiikka_8c_ad2ac527cc2937e5790c1c40d9170bda6}\index{logiikka.c@{logiikka.c}!changeboard@{changeboard}}
+\index{changeboard@{changeboard}!logiikka.c@{logiikka.c}}
+\doxysubsubsection{\texorpdfstring{changeboard()}{changeboard()}}
+{\footnotesize\ttfamily \label{logiikka_8c_ad2ac527cc2937e5790c1c40d9170bda6} 
+void changeboard (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Laskee jokaiselle solulle sen tulevan tilan. 
+
+\Hypertarget{logiikka_8c_a282bf24b3b9377f4a919ff69ec96b9b6}\index{logiikka.c@{logiikka.c}!countneighbors@{countneighbors}}
+\index{countneighbors@{countneighbors}!logiikka.c@{logiikka.c}}
+\doxysubsubsection{\texorpdfstring{countneighbors()}{countneighbors()}}
+{\footnotesize\ttfamily \label{logiikka_8c_a282bf24b3b9377f4a919ff69ec96b9b6} 
+void countneighbors (\begin{DoxyParamCaption}\item[{int}]{row}{, }\item[{int}]{col}{, }\item[{int}]{counts}{\mbox{[}\+SPECIES+1\mbox{]}}\end{DoxyParamCaption})}
+
+
+
+Laskee solun ympärillä olevien lajien määrät. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em row} & Solun rivi. \\
+\hline
+{\em col} & Solun sarake. \\
+\hline
+{\em counts} & Taulukko, johon tallennetaan lajikohtaiset naapurimäärät. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{logiikka_8c_af1e39aae281fc054300ee3009c947da1}\index{logiikka.c@{logiikka.c}!mergeboard@{mergeboard}}
+\index{mergeboard@{mergeboard}!logiikka.c@{logiikka.c}}
+\doxysubsubsection{\texorpdfstring{mergeboard()}{mergeboard()}}
+{\footnotesize\ttfamily \label{logiikka_8c_af1e39aae281fc054300ee3009c947da1} 
+void mergeboard (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Päivittää tulevan sukupolven nykyiseksi. 
+
+\Hypertarget{logiikka_8c_a23cde76d8b1cddbc93139e4755beeb39}\index{logiikka.c@{logiikka.c}!randomspawn@{randomspawn}}
+\index{randomspawn@{randomspawn}!logiikka.c@{logiikka.c}}
+\doxysubsubsection{\texorpdfstring{randomspawn()}{randomspawn()}}
+{\footnotesize\ttfamily \label{logiikka_8c_a23cde76d8b1cddbc93139e4755beeb39} 
+void randomspawn (\begin{DoxyParamCaption}\item[{int}]{counts}{\mbox{[}\+SPECIES\mbox{]}}\end{DoxyParamCaption})}
+
+
+
+Luo satunnaisia populaatiokeskittymiä jokaiselle lajille. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em counts} & Lajikohtaiset aloitusmäärät. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{logiikka_8c_a7d4a43633e7c6085559d28059c6538e1}\index{logiikka.c@{logiikka.c}!showpopulation@{showpopulation}}
+\index{showpopulation@{showpopulation}!logiikka.c@{logiikka.c}}
+\doxysubsubsection{\texorpdfstring{showpopulation()}{showpopulation()}}
+{\footnotesize\ttfamily \label{logiikka_8c_a7d4a43633e7c6085559d28059c6538e1} 
+void showpopulation (\begin{DoxyParamCaption}\item[{int}]{generation}{}\end{DoxyParamCaption})}
+
+
+
+Näyttää populaatiotiedot info-\/paneelissa. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em generation} & Nykyinen sukupolvi. \\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-var-members}
+\Hypertarget{logiikka_8c_doc-var-members}
+\doxysubsection{Variable Documentation}
+\Hypertarget{logiikka_8c_abdd93d0a85cc2290045b635b096326da}\index{logiikka.c@{logiikka.c}!board@{board}}
+\index{board@{board}!logiikka.c@{logiikka.c}}
+\doxysubsubsection{\texorpdfstring{board}{board}}
+{\footnotesize\ttfamily \label{logiikka_8c_abdd93d0a85cc2290045b635b096326da} 
+struct \mbox{\hyperlink{structcell}{cell}} board\mbox{[}\mbox{\hyperlink{game_8h_ac6f18a9e1d00b4637522b1b469a92021}{ROW}}\mbox{]}\mbox{[}\mbox{\hyperlink{game_8h_a1f55eb6587481328c753a5c438275a3e}{COLUMN}}\mbox{]} = \{0\}}
+
+Pelilauta 

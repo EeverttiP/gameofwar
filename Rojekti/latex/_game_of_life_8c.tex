@@ -1,0 +1,73 @@
+\doxysection{Game\+Of\+Life.\+c File Reference}
+\hypertarget{_game_of_life_8c}{}\label{_game_of_life_8c}\index{GameOfLife.c@{GameOfLife.c}}
+
+
+Game of War -\/simulaation pääohjelma ja valikkorakenteet.  
+
+
+{\ttfamily \#include $<$ncurses.\+h$>$}\newline
+{\ttfamily \#include $<$stdlib.\+h$>$}\newline
+{\ttfamily \#include $<$unistd.\+h$>$}\newline
+{\ttfamily \#include "{}game.\+h"{}}\newline
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{_game_of_life_8c_a9d4a2080871448b284a8449cd899898f}{MENU\+\_\+\+ITEMS}}~(2 + \mbox{\hyperlink{game_8h_aa3cbddd4048a98831767857b4084e136}{SPECIES}})
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{_game_of_life_8c_ae66f6b31b5ad750f1fe042a706a4e3d4}{main}} ()
+\begin{DoxyCompactList}\small\item\em Ohjelman pääfunktio. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Game of War -\/simulaation pääohjelma ja valikkorakenteet. 
+
+\begin{DoxyAuthor}{Author}
+Eevertti Pylkkä 
+\end{DoxyAuthor}
+\begin{DoxyDate}{Date}
+2025-\/12-\/03 
+\end{DoxyDate}
+\begin{DoxyVersion}{Version}
+1.\+5
+\end{DoxyVersion}
+
+
+Tämä tiedosto sisältää ohjelman pääsilmukan, valikon käsittelyn ja pelin käynnistykseen liittyvät toiminnot. Varsinainen logiikka ja grafiikka on hajautettu omiin moduuleihinsa. 
+
+\label{doc-define-members}
+\Hypertarget{_game_of_life_8c_doc-define-members}
+\doxysubsection{Macro Definition Documentation}
+\Hypertarget{_game_of_life_8c_a9d4a2080871448b284a8449cd899898f}\index{GameOfLife.c@{GameOfLife.c}!MENU\_ITEMS@{MENU\_ITEMS}}
+\index{MENU\_ITEMS@{MENU\_ITEMS}!GameOfLife.c@{GameOfLife.c}}
+\doxysubsubsection{\texorpdfstring{MENU\_ITEMS}{MENU\_ITEMS}}
+{\footnotesize\ttfamily \label{_game_of_life_8c_a9d4a2080871448b284a8449cd899898f} 
+\#define MENU\+\_\+\+ITEMS~(2 + \mbox{\hyperlink{game_8h_aa3cbddd4048a98831767857b4084e136}{SPECIES}})}
+
+Valikon kohtien kokonaismäärä 
+
+\label{doc-func-members}
+\Hypertarget{_game_of_life_8c_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{_game_of_life_8c_ae66f6b31b5ad750f1fe042a706a4e3d4}\index{GameOfLife.c@{GameOfLife.c}!main@{main}}
+\index{main@{main}!GameOfLife.c@{GameOfLife.c}}
+\doxysubsubsection{\texorpdfstring{main()}{main()}}
+{\footnotesize\ttfamily \label{_game_of_life_8c_ae66f6b31b5ad750f1fe042a706a4e3d4} 
+int main (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Ohjelman pääfunktio. 
+
+Hoitaa valikkorakenteet, käyttäjän syötteet, alustukset, simulaation pääsilmukan ja lopuksi ikkunoiden purkamisen.
+
+\begin{DoxyReturn}{Returns}
+0 kun ohjelma päättyy normaalisti. 
+\end{DoxyReturn}
+\texorpdfstring{$<$}{<} Sukupolvien määrä
+
+\texorpdfstring{$<$}{<} Viive millisekunteina
+
+\texorpdfstring{$<$}{<} Jokaisen lajin aloituspopulaatio

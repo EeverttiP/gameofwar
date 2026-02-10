@@ -1,0 +1,53 @@
+\doxysection{game.\+h}
+\hypertarget{game_8h_source}{}\label{game_8h_source}\mbox{\hyperlink{game_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00015\ \textcolor{preprocessor}{\#ifndef\ GAME\_H}}
+\DoxyCodeLine{00016\ \textcolor{preprocessor}{\#define\ GAME\_H}}
+\DoxyCodeLine{00017\ }
+\DoxyCodeLine{00018\ \textcolor{comment}{/*\ Includet\ */}}
+\DoxyCodeLine{00019\ \textcolor{preprocessor}{\#include\ <ncurses.h>}}
+\DoxyCodeLine{00020\ }
+\DoxyCodeLine{00021\ \textcolor{comment}{/*\ Definet\ */}}
+\DoxyCodeLine{00022\ \textcolor{preprocessor}{\#define\ ROW\ 50\ \ \ \ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00023\ \textcolor{preprocessor}{\#define\ COLUMN\ 120\ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00024\ \textcolor{preprocessor}{\#define\ SPECIES\ 3\ \ \ \ \ \ \ \ \ \ \ }\textcolor{preprocessor}{}}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00029\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structcell}{cell}}\ \{}
+\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{structcell_ab04e2d55ea4a544f3575812582af7b51}{current}};\ \ \ }
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{structcell_aa241470e0d60c525670c532ac936a87b}{future}};\ \ \ \ }
+\DoxyCodeLine{00032\ \};}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00037\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct\ }\{}
+\DoxyCodeLine{00038\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}\ *\mbox{\hyperlink{struct_menu_item_a8f8f80d37794cde9472343e4487ba3eb}{name}};\ \ \ }
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keywordtype}{int}\ *\mbox{\hyperlink{struct_menu_item_a1f383aee95bb3864942bbeb7416cbcad}{value}};\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{struct_menu_item_ae5015ae237b755d4669fde3a4afa2ceb}{options}}[5];\ \ \ \ \ }
+\DoxyCodeLine{00041\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{struct_menu_item_a7369a54bcbd2d42359188cf9a5966e74}{opt\_count}};\ \ \ \ \ \ }
+\DoxyCodeLine{00042\ \}\ \mbox{\hyperlink{struct_menu_item}{MenuItem}};}
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00044\ \textcolor{comment}{/*\ Globaalit\ pelilaudat\ */}}
+\DoxyCodeLine{00045\ \textcolor{keyword}{extern}\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structcell}{cell}}\ \mbox{\hyperlink{game_8h_abdd93d0a85cc2290045b635b096326da}{board}}[\mbox{\hyperlink{game_8h_ac6f18a9e1d00b4637522b1b469a92021}{ROW}}][\mbox{\hyperlink{game_8h_a1f55eb6587481328c753a5c438275a3e}{COLUMN}}];}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00047\ \textcolor{comment}{/*\ Ikkunaviittaukset\ */}}
+\DoxyCodeLine{00048\ \textcolor{keyword}{extern}\ WINDOW\ *\mbox{\hyperlink{game_8h_af89aaaf4326fffccede1cb603a5fefb6}{info\_win}};}
+\DoxyCodeLine{00049\ \textcolor{keyword}{extern}\ WINDOW\ *\mbox{\hyperlink{game_8h_afe5685d2e14ea87d5e6c17cf56fa36f4}{menu\_win}};}
+\DoxyCodeLine{00050\ }
+\DoxyCodeLine{00051\ \textcolor{comment}{/*\ Logiikka-\/funktiot\ */}}
+\DoxyCodeLine{00052\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{game_8h_ad2ac527cc2937e5790c1c40d9170bda6}{changeboard}}();}
+\DoxyCodeLine{00053\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{game_8h_af1e39aae281fc054300ee3009c947da1}{mergeboard}}();}
+\DoxyCodeLine{00054\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{game_8h_a282bf24b3b9377f4a919ff69ec96b9b6}{countneighbors}}(\textcolor{keywordtype}{int}\ row,\ \textcolor{keywordtype}{int}\ col,\ \textcolor{keywordtype}{int}\ counts[\mbox{\hyperlink{game_8h_aa3cbddd4048a98831767857b4084e136}{SPECIES}}\ +\ 1]);}
+\DoxyCodeLine{00055\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{game_8h_a23cde76d8b1cddbc93139e4755beeb39}{randomspawn}}(\textcolor{keywordtype}{int}\ counts[\mbox{\hyperlink{game_8h_aa3cbddd4048a98831767857b4084e136}{SPECIES}}]);}
+\DoxyCodeLine{00056\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{game_8h_a7d4a43633e7c6085559d28059c6538e1}{showpopulation}}(\textcolor{keywordtype}{int}\ generation);}
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00058\ \textcolor{comment}{/*\ Grafiikka-\/funktiot\ */}}
+\DoxyCodeLine{00059\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{game_8h_a90921b5fa15cc220c0e8dfae934e899c}{gfx\_init}}();}
+\DoxyCodeLine{00060\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{game_8h_aa529610ebeaacc3607ff071d676287ef}{gfx\_draw\_board}}();}
+\DoxyCodeLine{00061\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{game_8h_a05144690732bd657bb4ef5c61b22ac88}{gfx\_end}}();}
+\DoxyCodeLine{00062\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{game_8h_ad3cd972b2131a2e8ba0b1d67791bba1a}{gfx\_menu\_init}}(\textcolor{keywordtype}{int}\ items);}
+\DoxyCodeLine{00063\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{game_8h_a61608e45fb57d74db543574e5c265f63}{gfx\_menu\_draw}}(\textcolor{keywordtype}{int}\ selected,\ \mbox{\hyperlink{struct_menu_item}{MenuItem}}\ *menu,\ \textcolor{keywordtype}{int}\ menu\_items,\ \textcolor{keywordtype}{int}\ *idx);}
+\DoxyCodeLine{00064\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{game_8h_ab0b4c22cd798389c6536eff454529549}{gfx\_menu\_end}}();}
+\DoxyCodeLine{00065\ }
+\DoxyCodeLine{00066\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}
